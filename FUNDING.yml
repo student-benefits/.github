@@ -1,0 +1,8 @@
+# Funding / "Sponsor" button shown on every repo. Uncomment lines you want.
+# The `custom:` field can point anywhere — useful as a generic traffic
+# redirect (consulting page, contact form, demo URL).
+#
+# github: [jonasneves]
+# custom:
+#   - https://neves.cloud
+#   - https://jonasneves.com

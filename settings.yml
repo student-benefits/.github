@@ -1,0 +1,33 @@
+# Declarative repo settings via the probot/settings App
+# (https://github.com/probot/settings). Install the App on the repo for this
+# to take effect; until then this file is inert.
+#
+# repository:
+#   has_issues: true
+#   has_projects: false
+#   has_wiki: false
+#   allow_squash_merge: true
+#   allow_merge_commit: false
+#   allow_rebase_merge: false
+#   delete_branch_on_merge: true
+#
+# labels:
+#   - name: bug
+#     color: d73a4a
+#   - name: enhancement
+#     color: a2eeef
+#   - name: inquiry
+#     color: 0e8a16
+#   - name: consulting
+#     color: 0e8a16
+#   - name: demo
+#     color: bfd4f2
+#   - name: todo
+#     color: ededed
+#
+# branches:
+#   - name: main
+#     protection:
+#       required_pull_request_reviews: null
+#       enforce_admins: false
+#       restrictions: null

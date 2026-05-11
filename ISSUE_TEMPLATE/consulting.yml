@@ -1,0 +1,32 @@
+# Consulting / collaboration inquiry. Uncomment to activate as a universal
+# inbound channel: every one of my repos gets this option in "New Issue".
+#
+# name: Consulting / collaboration inquiry
+# description: Reach out about a paid engagement, advisory, or collaboration.
+# labels: [inquiry, consulting]
+# body:
+#   - type: input
+#     id: company
+#     attributes:
+#       label: Company / org
+#   - type: input
+#     id: contact
+#     attributes:
+#       label: Best way to reach you
+#       description: Email, LinkedIn, etc.
+#   - type: textarea
+#     id: scope
+#     attributes:
+#       label: What are you trying to do?
+#       description: As much or as little as you'd like to share publicly.
+#     validations:
+#       required: true
+#   - type: dropdown
+#     id: timeline
+#     attributes:
+#       label: Timeline
+#       options:
+#         - Exploratory
+#         - Within a quarter
+#         - This month
+#         - Urgent

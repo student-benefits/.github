@@ -1,0 +1,16 @@
+# Feature request. Uncomment to activate.
+#
+# name: Feature request
+# description: A new capability or enhancement.
+# labels: [enhancement]
+# body:
+#   - type: textarea
+#     id: problem
+#     attributes:
+#       label: What's the problem this would solve?
+#     validations:
+#       required: true
+#   - type: textarea
+#     id: idea
+#     attributes:
+#       label: What did you have in mind?

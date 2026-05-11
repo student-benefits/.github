@@ -1,0 +1,12 @@
+# Inherited config for "New Issue" pages across all my repos that don't
+# override. Uncomment to disable blank issues globally, route help requests,
+# or surface external links above the template picker.
+#
+# blank_issues_enabled: false
+# contact_links:
+#   - name: Live help
+#     url: https://neves.cloud
+#     about: Open the site — the floating bot can route most questions.
+#   - name: Email
+#     url: mailto:hello@jonasneves.com
+#     about: For anything you'd rather not file publicly.

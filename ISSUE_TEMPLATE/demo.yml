@@ -1,0 +1,21 @@
+# Demo request. Uncomment to activate.
+#
+# name: Demo request
+# description: Request a walkthrough of one of these projects.
+# labels: [demo]
+# body:
+#   - type: input
+#     id: project
+#     attributes:
+#       label: Which project?
+#       description: Repo name or neves.cloud URL.
+#     validations:
+#       required: true
+#   - type: input
+#     id: contact
+#     attributes:
+#       label: Best way to reach you
+#   - type: textarea
+#     id: context
+#     attributes:
+#       label: What would you like to see?
